@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<pattern id="st" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="64" height="64" fill="#FF7059"/><rect width="22" height="64" fill="#F8664F"/></pattern>
+<clipPath id="card"><rect x="212" y="192" width="600" height="640" rx="56"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#st)"/>
+<g transform="rotate(-5 512 512)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="244" y="224" width="600" height="640" rx="56" fill="#141414"/>
+<g clip-path="url(#card)">
+<rect x="200" y="180" width="640" height="680" fill="#FFFEFA"/>
+<path d="M200 180 H840 V242 L200 800 Z" fill="#6685FF"/>
+<path d="M200 620 Q330 430 540 470 L200 770 Z" fill="#B2EC54" stroke="#141414" stroke-width="26"/>
+<circle cx="360" cy="330" r="64" fill="#FFD541" stroke="#141414" stroke-width="26"/>
+<line x1="540" y1="640" x2="730" y2="640" stroke="#141414" stroke-width="26"/>
+<line x1="450" y1="715" x2="730" y2="715" stroke="#141414" stroke-width="26"/>
+<line x1="372" y1="790" x2="730" y2="790" stroke="#141414" stroke-width="26"/>
+<line x1="180" y1="818" x2="860" y2="226" stroke="#141414" stroke-width="30"/>
+</g>
+<rect x="212" y="192" width="600" height="640" rx="56" fill="none" stroke="#141414" stroke-width="30"/>
+<path d="M600 400 L626 470 L696 496 L626 522 L600 592 L574 522 L504 496 L574 470 Z" fill="#FFD541" stroke="#141414" stroke-width="22"/>
+</g>
+</svg>
