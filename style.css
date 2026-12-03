@@ -164,7 +164,8 @@ a:hover {
   line-height: 1.25;
   letter-spacing: 0.01em;
   color: var(--yellow);
-  -webkit-text-stroke: 7px #141414;
+  /* Scales with the type, so small screens don't fill in the strokes of the characters. */
+  -webkit-text-stroke: 0.15em #141414;
   paint-order: stroke fill;
 }
 
